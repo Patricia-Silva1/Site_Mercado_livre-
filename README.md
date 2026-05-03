@@ -35,4 +35,8 @@ Um dos principais desafios foi manter a estrutura de **3 colunas fixas** sem com
 3. Abra o arquivo `index.html` em seu navegador.
 
 ---
-Desenvolvido por **Patricia Developer** 🚀
+## 🙋‍♀️ Autora
+
+Desenvolvido com 💙 por **Patricia Silva**  
+🔗 [GitHub](https://github.com/Patricia-Silva1)
+link do projeto 🔗 [Projeto](https://site-mercado-livre-desenvolvido.vercel.app/)
