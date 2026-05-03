@@ -37,6 +37,6 @@ Um dos principais desafios foi manter a estrutura de **3 colunas fixas** sem com
 ---
 ## 🙋‍♀️ Autora
 
-Desenvolvido com 💙 por **Patricia Silva**  
+Desenvolvido por **Patricia Developer** 🚀  
 🔗 [GitHub](https://github.com/Patricia-Silva1)
 link do projeto 🔗 [Projeto](https://site-mercado-livre-desenvolvido.vercel.app/)
